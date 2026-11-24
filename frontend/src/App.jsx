@@ -1,9 +1,8 @@
+
+import PasswordStrengthChecker from './components/PasswordStrengthChecker';
+
 function App() {
-  return (
-    <main>
-      Vigil
-    </main>
-  )
+  return <PasswordStrengthChecker />;
 }
 
-export default App
+export default App;
